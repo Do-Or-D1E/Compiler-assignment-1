@@ -1,0 +1,51 @@
+## Test 5 - Comments Testing
+## This is a single-line comment
+
+start
+    ## Single-line comments should be ignored
+    declare Count = 10; ## This comment is after code
+    
+    #| This is a multi-line comment
+       that spans multiple lines
+       and should be completely ignored |#
+    
+    declare Value = 20;
+    
+    #| Multi-line comment before if statement
+       Testing line number tracking |#
+    if (Count >= 10) {
+        ## Comment inside block
+        output "Value is high";
+        #| Another multi-line
+           comment here |#
+    }
+    
+    ## Multiple single-line comments
+    ## Line 1
+    ## Line 2
+    ## Line 3
+    declare Result = 30;
+    
+    #|
+    Multi-line comment
+    with many lines
+    to test
+    line number
+    tracking
+    |#
+    
+    ## Comment with special characters: @#$%^&*()
+    declare Special = 100;
+    
+    #| Nested-looking comment #| but not really nested |#
+    
+    loop (Count < 100) {
+        ## Comment in loop
+        Count++; ## Increment
+        #| Multi-line in loop
+           still ignored |#
+    }
+    
+    ## Final comment
+finish
+## Comment after finish

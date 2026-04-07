@@ -1,0 +1,75 @@
+Language Grammar Specification for CustomLang
+=============================================
+
+1. LEXICAL SPECIFICATIONS (Tokens)
+----------------------------------
+KEYWORD    ::= start | finish | declare | if | else | loop | condition | break | continue | input | output | function | return
+IDENTIFIER ::= [A-Z][a-z0-9_]{0,30}
+INTEGER    ::= [+-]?[0-9]+
+FLOAT      ::= [+-]?[0-9]+\.[0-9]{1,6}([eE][+-]?[0-9]+)?
+STRING     ::= "([^"\\\n]|\\.)*"
+CHAR       ::= '([^'\\\n]|\\.)'
+BOOLEAN    ::= true | false
+COMMENT    ::= ##.* | #| .* |#
+
+2. SYNTACTIC GRAMMAR (BNF Notation)
+-----------------------------------
+<Program>        ::= "start" <StatementList> "finish"
+
+<StatementList>  ::= <Statement> <StatementList> 
+                   | ε
+
+<Statement>      ::= <Declaration>
+                   | <Assignment>
+                   | <IfStatement>
+                   | <LoopStatement>
+                   | <FunctionDecl>
+                   | <IOStatement>
+                   | <ControlFlow>
+                   | <Block>
+
+<Block>          ::= "{" <StatementList> "}"
+
+<Declaration>    ::= "declare" <Identifier> "=" <Expression> ";"
+                   | "declare" <Identifier> "[" <Integer> "]" ";"  (Array Declaration)
+
+<Assignment>     ::= <Identifier> <AssignOp> <Expression> ";"
+
+<IfStatement>    ::= "if" "(" <Condition> ")" <Block> <ElsePart>
+<ElsePart>       ::= "else" <Block>
+                   | ε
+
+<LoopStatement>  ::= "loop" "(" <Condition> ")" <Block>
+
+<Condition>      ::= <Expression> <RelOp> <Expression>
+                   | <Expression>  (Boolean variable)
+
+<FunctionDecl>   ::= "function" <Identifier> "(" <ParamList> ")" ":" <Block>
+<ParamList>      ::= <Identifier> "," <ParamList>
+                   | <Identifier>
+                   | ε
+
+<IOStatement>    ::= "input" <Identifier> ";"
+                   | "output" <Expression> ";"
+
+<ControlFlow>    ::= "return" <Expression> ";"
+                   | "break" ";"
+                   | "continue" ";"
+
+<Expression>     ::= <Term> <AddOp> <Expression>
+                   | <Term>
+
+<Term>           ::= <Factor> <MulOp> <Term>
+                   | <Factor>
+
+<Factor>         ::= "(" <Expression> ")"
+                   | <Identifier>
+                   | <Literal>
+                   | <FunctionCall>
+
+<AssignOp>       ::= "=" | "+=" | "-=" | "*=" | "/="
+<RelOp>          ::= "==" | "!=" | "<" | "<=" | ">" | ">=" | "&&" | "||"
+<AddOp>          ::= "+" | "-"
+<MulOp>          ::= "*" | "/" | "%" | "**"
+
+<Literal>        ::= <Integer> | <Float> | <String> | <Char> | <Boolean>

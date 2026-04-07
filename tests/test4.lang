@@ -1,0 +1,7 @@
+## Error Test
+start
+  declare 1Var = 10;      ## Invalid ID (starts with digit)
+  float f = 1.2.3;        ## Malformed float
+  string s = "hello       ## Unterminated string
+  int x = @;              ## Invalid character
+finish

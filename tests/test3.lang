@@ -1,0 +1,35 @@
+## Test 3 - String and Character Literals with Escape Sequences
+
+start
+    ## String literals with various escape sequences
+    declare Newline = "Line 1\nLine 2\nLine 3";
+    declare Tabs = "Column1\tColumn2\tColumn3";
+    declare Quotes = "He said \"Hello World\" to me";
+    declare Backslash = "Path: C:\\Users\\Documents\\file.txt";
+    declare Mixed = "Text\nNew Line\tTab \"Quote\" and \\ backslash";
+    declare Return = "First\rSecond";
+    
+    ## Character literals
+    declare Letter = 'A';
+    declare Digit = '9';
+    declare Space = ' ';
+    
+    ## Escaped character literals
+    declare SingleQuote = '\'';
+    declare Newchar = '\n';
+    declare Tabchar = '\t';
+    declare Backchar = '\\';
+    declare Quotechar = '\"';
+    declare Returnchar = '\r';
+    
+    ## Complex strings in expressions
+    if (Name == "John\nDoe" && Code != '\n') {
+        output "Name: \"John Doe\"\nStatus: Active";
+    }
+    
+    ## Strings with multiple escape sequences
+    declare Complex = "Line1\n\tIndented \"Quote\"\n\t\tDouble Indent\\Path";
+    declare Message = "Error:\n\tFile not found at \"C:\\Program Files\\App\"\n\tPlease check the path";
+    
+    output "Test\nComplete\t\"Success\"";
+finish

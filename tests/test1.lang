@@ -1,0 +1,43 @@
+## Test Program - All Valid Tokens
+#| This is a multi-line comment
+   testing all token types |#
+
+start
+    ## Keywords: start, finish, loop, condition, declare, output, input, function, return, break, continue, else, if
+    declare Count = 10;
+    declare Total_sum = +42;
+    declare Negative = -567;
+    declare Pi = 3.14159;
+    declare Scientific = 1.5e10;
+    declare Flag = true;
+    declare Status = false;
+    declare Message = "Hello World\nNew Line\tTab \"Quote\"";
+    declare Letter = 'A';
+    declare Escaped = '\'';
+    
+    ## Operators: +, -, *, /, %, **, ==, !=, <=, >=, <, >, &&, ||, !, =, +=, -=, *=, /=, ++, --
+    if (Count >= 10 && Flag == true || !Status) {
+        Total_sum += Count;
+        Count++;
+        output "Count is high";
+    } else {
+        Count--;
+        Total_sum -= 5;
+    }
+    
+    ## Punctuators: ( ) { } [ ] , ; :
+    declare Array[10];
+    function Calculate(X, Y, Z): {
+        return X ** 2 + Y * Z / 2 % 3;
+    }
+    
+    loop (Count < 100) {
+        condition (Count != 50) {
+            break;
+        }
+        continue;
+    }
+    
+    input Count;
+    output Total_sum;
+finish

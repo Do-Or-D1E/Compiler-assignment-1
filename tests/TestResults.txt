@@ -1,0 +1,948 @@
+================================================================================
+TEST 1: ALL VALID TOKENS
+Purpose: Happy path test with at least one example of every token type
+File: tests/test1.lang
+================================================================================
+
+<KEYWORD, "start", Line: 5, Col: 1>
+<KEYWORD, "declare", Line: 7, Col: 5>
+<IDENTIFIER, "Count", Line: 7, Col: 13>
+<OPERATOR, "=", Line: 7, Col: 19>
+<INTEGER_LITERAL, "10", Line: 7, Col: 21>
+<PUNCTUATOR, ";", Line: 7, Col: 23>
+<KEYWORD, "declare", Line: 8, Col: 5>
+<IDENTIFIER, "Total_sum", Line: 8, Col: 13>
+<OPERATOR, "=", Line: 8, Col: 23>
+<INTEGER_LITERAL, "+42", Line: 8, Col: 25>
+<PUNCTUATOR, ";", Line: 8, Col: 28>
+<KEYWORD, "declare", Line: 9, Col: 5>
+<IDENTIFIER, "Negative", Line: 9, Col: 13>
+<OPERATOR, "=", Line: 9, Col: 22>
+<INTEGER_LITERAL, "-567", Line: 9, Col: 24>
+<PUNCTUATOR, ";", Line: 9, Col: 28>
+<KEYWORD, "declare", Line: 10, Col: 5>
+<IDENTIFIER, "Pi", Line: 10, Col: 13>
+<OPERATOR, "=", Line: 10, Col: 16>
+<FLOAT_LITERAL, "3.14159", Line: 10, Col: 18>
+<PUNCTUATOR, ";", Line: 10, Col: 25>
+<KEYWORD, "declare", Line: 11, Col: 5>
+<IDENTIFIER, "Scientific", Line: 11, Col: 13>
+<OPERATOR, "=", Line: 11, Col: 24>
+<FLOAT_LITERAL, "1.5e10", Line: 11, Col: 26>
+<PUNCTUATOR, ";", Line: 11, Col: 32>
+<KEYWORD, "declare", Line: 12, Col: 5>
+<IDENTIFIER, "Flag", Line: 12, Col: 13>
+<OPERATOR, "=", Line: 12, Col: 18>
+<BOOLEAN_LITERAL, "true", Line: 12, Col: 20>
+<PUNCTUATOR, ";", Line: 12, Col: 24>
+<KEYWORD, "declare", Line: 13, Col: 5>
+<IDENTIFIER, "Status", Line: 13, Col: 13>
+<OPERATOR, "=", Line: 13, Col: 20>
+<BOOLEAN_LITERAL, "false", Line: 13, Col: 22>
+<PUNCTUATOR, ";", Line: 13, Col: 27>
+<KEYWORD, "declare", Line: 14, Col: 5>
+<IDENTIFIER, "Message", Line: 14, Col: 13>
+<OPERATOR, "=", Line: 14, Col: 21>
+<STRING_LITERAL, ""Hello World\nNew Line\tTab \"Quote\""", Line: 14, Col: 23>
+<PUNCTUATOR, ";", Line: 14, Col: 61>
+<KEYWORD, "declare", Line: 15, Col: 5>
+<IDENTIFIER, "Letter", Line: 15, Col: 13>
+<OPERATOR, "=", Line: 15, Col: 20>
+<CHAR_LITERAL, "'A'", Line: 15, Col: 22>
+<PUNCTUATOR, ";", Line: 15, Col: 25>
+<KEYWORD, "declare", Line: 16, Col: 5>
+<IDENTIFIER, "Escaped", Line: 16, Col: 13>
+<OPERATOR, "=", Line: 16, Col: 21>
+<CHAR_LITERAL, "'\''", Line: 16, Col: 23>
+<PUNCTUATOR, ";", Line: 16, Col: 27>
+<KEYWORD, "if", Line: 19, Col: 5>
+<PUNCTUATOR, "(", Line: 19, Col: 8>
+<IDENTIFIER, "Count", Line: 19, Col: 9>
+<OPERATOR, ">=", Line: 19, Col: 15>
+<INTEGER_LITERAL, "10", Line: 19, Col: 18>
+<OPERATOR, "&&", Line: 19, Col: 21>
+<IDENTIFIER, "Flag", Line: 19, Col: 24>
+<OPERATOR, "==", Line: 19, Col: 29>
+<BOOLEAN_LITERAL, "true", Line: 19, Col: 32>
+<OPERATOR, "||", Line: 19, Col: 37>
+<OPERATOR, "!", Line: 19, Col: 40>
+<IDENTIFIER, "Status", Line: 19, Col: 41>
+<PUNCTUATOR, ")", Line: 19, Col: 47>
+<PUNCTUATOR, "{", Line: 19, Col: 49>
+<IDENTIFIER, "Total_sum", Line: 20, Col: 9>
+<OPERATOR, "+=", Line: 20, Col: 19>
+<IDENTIFIER, "Count", Line: 20, Col: 22>
+<PUNCTUATOR, ";", Line: 20, Col: 27>
+<IDENTIFIER, "Count", Line: 21, Col: 9>
+<OPERATOR, "++", Line: 21, Col: 14>
+<PUNCTUATOR, ";", Line: 21, Col: 16>
+<KEYWORD, "output", Line: 22, Col: 9>
+<STRING_LITERAL, ""Count is high"", Line: 22, Col: 16>
+<PUNCTUATOR, ";", Line: 22, Col: 31>
+<PUNCTUATOR, "}", Line: 23, Col: 5>
+<KEYWORD, "else", Line: 23, Col: 7>
+<PUNCTUATOR, "{", Line: 23, Col: 12>
+<IDENTIFIER, "Count", Line: 24, Col: 9>
+<OPERATOR, "--", Line: 24, Col: 14>
+<PUNCTUATOR, ";", Line: 24, Col: 16>
+<IDENTIFIER, "Total_sum", Line: 25, Col: 9>
+<OPERATOR, "-=", Line: 25, Col: 19>
+<INTEGER_LITERAL, "5", Line: 25, Col: 22>
+<PUNCTUATOR, ";", Line: 25, Col: 23>
+<PUNCTUATOR, "}", Line: 26, Col: 5>
+<KEYWORD, "declare", Line: 29, Col: 5>
+<IDENTIFIER, "Array", Line: 29, Col: 13>
+<PUNCTUATOR, "[", Line: 29, Col: 18>
+<INTEGER_LITERAL, "10", Line: 29, Col: 19>
+<PUNCTUATOR, "]", Line: 29, Col: 21>
+<PUNCTUATOR, ";", Line: 29, Col: 22>
+<KEYWORD, "function", Line: 30, Col: 5>
+<IDENTIFIER, "Calculate", Line: 30, Col: 14>
+<PUNCTUATOR, "(", Line: 30, Col: 23>
+<IDENTIFIER, "X", Line: 30, Col: 24>
+<PUNCTUATOR, ",", Line: 30, Col: 25>
+<IDENTIFIER, "Y", Line: 30, Col: 27>
+<PUNCTUATOR, ",", Line: 30, Col: 28>
+<IDENTIFIER, "Z", Line: 30, Col: 30>
+<PUNCTUATOR, ")", Line: 30, Col: 31>
+<PUNCTUATOR, ":", Line: 30, Col: 32>
+<PUNCTUATOR, "{", Line: 30, Col: 34>
+<KEYWORD, "return", Line: 31, Col: 9>
+<IDENTIFIER, "X", Line: 31, Col: 16>
+<OPERATOR, "**", Line: 31, Col: 18>
+<INTEGER_LITERAL, "2", Line: 31, Col: 21>
+<OPERATOR, "+", Line: 31, Col: 23>
+<IDENTIFIER, "Y", Line: 31, Col: 25>
+<OPERATOR, "*", Line: 31, Col: 27>
+<IDENTIFIER, "Z", Line: 31, Col: 29>
+<OPERATOR, "/", Line: 31, Col: 31>
+<INTEGER_LITERAL, "2", Line: 31, Col: 33>
+<OPERATOR, "%", Line: 31, Col: 35>
+<INTEGER_LITERAL, "3", Line: 31, Col: 37>
+<PUNCTUATOR, ";", Line: 31, Col: 38>
+<PUNCTUATOR, "}", Line: 32, Col: 5>
+<KEYWORD, "loop", Line: 34, Col: 5>
+<PUNCTUATOR, "(", Line: 34, Col: 10>
+<IDENTIFIER, "Count", Line: 34, Col: 11>
+<OPERATOR, "<", Line: 34, Col: 17>
+<INTEGER_LITERAL, "100", Line: 34, Col: 19>
+<PUNCTUATOR, ")", Line: 34, Col: 22>
+<PUNCTUATOR, "{", Line: 34, Col: 24>
+<KEYWORD, "condition", Line: 35, Col: 9>
+<PUNCTUATOR, "(", Line: 35, Col: 19>
+<IDENTIFIER, "Count", Line: 35, Col: 20>
+<OPERATOR, "!=", Line: 35, Col: 26>
+<INTEGER_LITERAL, "50", Line: 35, Col: 29>
+<PUNCTUATOR, ")", Line: 35, Col: 31>
+<PUNCTUATOR, "{", Line: 35, Col: 33>
+<KEYWORD, "break", Line: 36, Col: 13>
+<PUNCTUATOR, ";", Line: 36, Col: 18>
+<PUNCTUATOR, "}", Line: 37, Col: 9>
+<KEYWORD, "continue", Line: 38, Col: 9>
+<PUNCTUATOR, ";", Line: 38, Col: 17>
+<PUNCTUATOR, "}", Line: 39, Col: 5>
+<KEYWORD, "input", Line: 41, Col: 5>
+<IDENTIFIER, "Count", Line: 41, Col: 11>
+<PUNCTUATOR, ";", Line: 41, Col: 16>
+<KEYWORD, "output", Line: 42, Col: 5>
+<IDENTIFIER, "Total_sum", Line: 42, Col: 12>
+<PUNCTUATOR, ";", Line: 42, Col: 21>
+<KEYWORD, "finish", Line: 43, Col: 1>
+<EOF, "EOF", Line: 44, Col: 1>
+
+--- Scanner Statistics ---
+Total Tokens: 144
+Lines Processed: 44
+Comments Removed: 5
+
+--- Token Counts ---
+KEYWORD: 24
+IDENTIFIER: 30
+INTEGER_LITERAL: 11
+FLOAT_LITERAL: 2
+STRING_LITERAL: 2
+CHAR_LITERAL: 2
+BOOLEAN_LITERAL: 3
+OPERATOR: 26
+PUNCTUATOR: 44
+EOF: 0
+
+--- Symbol Table ---
+Name                 Type            First Line      Freq      
+-------------------------------------------------------------
+Status               Identifier      13              2         
+Message              Identifier      14              1         
+Scientific           Identifier      11              1         
+Calculate            Identifier      30              1         
+Count                Identifier      7               8         
+Flag                 Identifier      12              2         
+Escaped              Identifier      16              1         
+Letter               Identifier      15              1         
+Array                Identifier      29              1         
+Negative             Identifier      9               1         
+X                    Identifier      30              2         
+Pi                   Identifier      10              1         
+Y                    Identifier      30              2         
+Z                    Identifier      30              2         
+Total_sum            Identifier      8               4         
+
+
+================================================================================
+TEST 2: COMPLEX EXPRESSIONS
+Purpose: Test operator precedence and complex formulas
+File: tests/test2.lang
+================================================================================
+
+<KEYWORD, "start", Line: 5, Col: 1>
+<KEYWORD, "declare", Line: 7, Col: 5>
+<IDENTIFIER, "Count", Line: 7, Col: 13>
+<OPERATOR, "=", Line: 7, Col: 19>
+<INTEGER_LITERAL, "10", Line: 7, Col: 21>
+<PUNCTUATOR, ";", Line: 7, Col: 23>
+<KEYWORD, "declare", Line: 8, Col: 5>
+<IDENTIFIER, "Total_sum", Line: 8, Col: 13>
+<OPERATOR, "=", Line: 8, Col: 23>
+<INTEGER_LITERAL, "+42", Line: 8, Col: 25>
+<PUNCTUATOR, ";", Line: 8, Col: 28>
+<KEYWORD, "declare", Line: 9, Col: 5>
+<IDENTIFIER, "Negative", Line: 9, Col: 13>
+<OPERATOR, "=", Line: 9, Col: 22>
+<INTEGER_LITERAL, "-567", Line: 9, Col: 24>
+<PUNCTUATOR, ";", Line: 9, Col: 28>
+<KEYWORD, "declare", Line: 10, Col: 5>
+<IDENTIFIER, "Pi", Line: 10, Col: 13>
+<OPERATOR, "=", Line: 10, Col: 16>
+<FLOAT_LITERAL, "3.14159", Line: 10, Col: 18>
+<PUNCTUATOR, ";", Line: 10, Col: 25>
+<KEYWORD, "declare", Line: 11, Col: 5>
+<IDENTIFIER, "Scientific", Line: 11, Col: 13>
+<OPERATOR, "=", Line: 11, Col: 24>
+<FLOAT_LITERAL, "1.5e10", Line: 11, Col: 26>
+<PUNCTUATOR, ";", Line: 11, Col: 32>
+<KEYWORD, "declare", Line: 12, Col: 5>
+<IDENTIFIER, "Flag", Line: 12, Col: 13>
+<OPERATOR, "=", Line: 12, Col: 18>
+<BOOLEAN_LITERAL, "true", Line: 12, Col: 20>
+<PUNCTUATOR, ";", Line: 12, Col: 24>
+<KEYWORD, "declare", Line: 13, Col: 5>
+<IDENTIFIER, "Status", Line: 13, Col: 13>
+<OPERATOR, "=", Line: 13, Col: 20>
+<BOOLEAN_LITERAL, "false", Line: 13, Col: 22>
+<PUNCTUATOR, ";", Line: 13, Col: 27>
+<KEYWORD, "declare", Line: 14, Col: 5>
+<IDENTIFIER, "Message", Line: 14, Col: 13>
+<OPERATOR, "=", Line: 14, Col: 21>
+<STRING_LITERAL, ""Hello World\nNew Line\tTab \"Quote\""", Line: 14, Col: 23>
+<PUNCTUATOR, ";", Line: 14, Col: 61>
+<KEYWORD, "declare", Line: 15, Col: 5>
+<IDENTIFIER, "Letter", Line: 15, Col: 13>
+<OPERATOR, "=", Line: 15, Col: 20>
+<CHAR_LITERAL, "'A'", Line: 15, Col: 22>
+<PUNCTUATOR, ";", Line: 15, Col: 25>
+<KEYWORD, "declare", Line: 16, Col: 5>
+<IDENTIFIER, "Escaped", Line: 16, Col: 13>
+<OPERATOR, "=", Line: 16, Col: 21>
+<CHAR_LITERAL, "'\''", Line: 16, Col: 23>
+<PUNCTUATOR, ";", Line: 16, Col: 27>
+<KEYWORD, "if", Line: 19, Col: 5>
+<PUNCTUATOR, "(", Line: 19, Col: 8>
+<IDENTIFIER, "Count", Line: 19, Col: 9>
+<OPERATOR, ">=", Line: 19, Col: 15>
+<INTEGER_LITERAL, "10", Line: 19, Col: 18>
+<OPERATOR, "&&", Line: 19, Col: 21>
+<IDENTIFIER, "Flag", Line: 19, Col: 24>
+<OPERATOR, "==", Line: 19, Col: 29>
+<BOOLEAN_LITERAL, "true", Line: 19, Col: 32>
+<OPERATOR, "||", Line: 19, Col: 37>
+<OPERATOR, "!", Line: 19, Col: 40>
+<IDENTIFIER, "Status", Line: 19, Col: 41>
+<PUNCTUATOR, ")", Line: 19, Col: 47>
+<PUNCTUATOR, "{", Line: 19, Col: 49>
+<IDENTIFIER, "Total_sum", Line: 20, Col: 9>
+<OPERATOR, "+=", Line: 20, Col: 19>
+<IDENTIFIER, "Count", Line: 20, Col: 22>
+<PUNCTUATOR, ";", Line: 20, Col: 27>
+<IDENTIFIER, "Count", Line: 21, Col: 9>
+<OPERATOR, "++", Line: 21, Col: 14>
+<PUNCTUATOR, ";", Line: 21, Col: 16>
+<KEYWORD, "output", Line: 22, Col: 9>
+<STRING_LITERAL, ""Count is high"", Line: 22, Col: 16>
+<PUNCTUATOR, ";", Line: 22, Col: 31>
+<PUNCTUATOR, "}", Line: 23, Col: 5>
+<KEYWORD, "else", Line: 23, Col: 7>
+<PUNCTUATOR, "{", Line: 23, Col: 12>
+<IDENTIFIER, "Count", Line: 24, Col: 9>
+<OPERATOR, "--", Line: 24, Col: 14>
+<PUNCTUATOR, ";", Line: 24, Col: 16>
+<IDENTIFIER, "Total_sum", Line: 25, Col: 9>
+<OPERATOR, "-=", Line: 25, Col: 19>
+<INTEGER_LITERAL, "5", Line: 25, Col: 22>
+<PUNCTUATOR, ";", Line: 25, Col: 23>
+<PUNCTUATOR, "}", Line: 26, Col: 5>
+<KEYWORD, "declare", Line: 29, Col: 5>
+<IDENTIFIER, "Array", Line: 29, Col: 13>
+<PUNCTUATOR, "[", Line: 29, Col: 18>
+<INTEGER_LITERAL, "10", Line: 29, Col: 19>
+<PUNCTUATOR, "]", Line: 29, Col: 21>
+<PUNCTUATOR, ";", Line: 29, Col: 22>
+<KEYWORD, "function", Line: 30, Col: 5>
+<IDENTIFIER, "Calculate", Line: 30, Col: 14>
+<PUNCTUATOR, "(", Line: 30, Col: 23>
+<IDENTIFIER, "X", Line: 30, Col: 24>
+<PUNCTUATOR, ",", Line: 30, Col: 25>
+<IDENTIFIER, "Y", Line: 30, Col: 27>
+<PUNCTUATOR, ",", Line: 30, Col: 28>
+<IDENTIFIER, "Z", Line: 30, Col: 30>
+<PUNCTUATOR, ")", Line: 30, Col: 31>
+<PUNCTUATOR, ":", Line: 30, Col: 32>
+<PUNCTUATOR, "{", Line: 30, Col: 34>
+<KEYWORD, "return", Line: 31, Col: 9>
+<IDENTIFIER, "X", Line: 31, Col: 16>
+<OPERATOR, "**", Line: 31, Col: 18>
+<INTEGER_LITERAL, "2", Line: 31, Col: 21>
+<OPERATOR, "+", Line: 31, Col: 23>
+<IDENTIFIER, "Y", Line: 31, Col: 25>
+<OPERATOR, "*", Line: 31, Col: 27>
+<IDENTIFIER, "Z", Line: 31, Col: 29>
+<OPERATOR, "/", Line: 31, Col: 31>
+<INTEGER_LITERAL, "2", Line: 31, Col: 33>
+<OPERATOR, "%", Line: 31, Col: 35>
+<INTEGER_LITERAL, "3", Line: 31, Col: 37>
+<PUNCTUATOR, ";", Line: 31, Col: 38>
+<PUNCTUATOR, "}", Line: 32, Col: 5>
+<KEYWORD, "loop", Line: 34, Col: 5>
+<PUNCTUATOR, "(", Line: 34, Col: 10>
+<IDENTIFIER, "Count", Line: 34, Col: 11>
+<OPERATOR, "<", Line: 34, Col: 17>
+<INTEGER_LITERAL, "100", Line: 34, Col: 19>
+<PUNCTUATOR, ")", Line: 34, Col: 22>
+<PUNCTUATOR, "{", Line: 34, Col: 24>
+<KEYWORD, "condition", Line: 35, Col: 9>
+<PUNCTUATOR, "(", Line: 35, Col: 19>
+<IDENTIFIER, "Count", Line: 35, Col: 20>
+<OPERATOR, "!=", Line: 35, Col: 26>
+<INTEGER_LITERAL, "50", Line: 35, Col: 29>
+<PUNCTUATOR, ")", Line: 35, Col: 31>
+<PUNCTUATOR, "{", Line: 35, Col: 33>
+<KEYWORD, "break", Line: 36, Col: 13>
+<PUNCTUATOR, ";", Line: 36, Col: 18>
+<PUNCTUATOR, "}", Line: 37, Col: 9>
+<KEYWORD, "continue", Line: 38, Col: 9>
+<PUNCTUATOR, ";", Line: 38, Col: 17>
+<PUNCTUATOR, "}", Line: 39, Col: 5>
+<KEYWORD, "input", Line: 41, Col: 5>
+<IDENTIFIER, "Count", Line: 41, Col: 11>
+<PUNCTUATOR, ";", Line: 41, Col: 16>
+<KEYWORD, "output", Line: 42, Col: 5>
+<IDENTIFIER, "Total_sum", Line: 42, Col: 12>
+<PUNCTUATOR, ";", Line: 42, Col: 21>
+<KEYWORD, "finish", Line: 43, Col: 1>
+<EOF, "EOF", Line: 44, Col: 1>
+
+--- Scanner Statistics ---
+Total Tokens: 144
+Lines Processed: 44
+Comments Removed: 5
+
+--- Token Counts ---
+KEYWORD: 24
+IDENTIFIER: 30
+INTEGER_LITERAL: 11
+FLOAT_LITERAL: 2
+STRING_LITERAL: 2
+CHAR_LITERAL: 2
+BOOLEAN_LITERAL: 3
+OPERATOR: 26
+PUNCTUATOR: 44
+EOF: 0
+
+--- Symbol Table ---
+Name                 Type            First Line      Freq      
+-------------------------------------------------------------
+Status               Identifier      13              2         
+Message              Identifier      14              1         
+Scientific           Identifier      11              1         
+Calculate            Identifier      30              1         
+Count                Identifier      7               8         
+Flag                 Identifier      12              2         
+Escaped              Identifier      16              1         
+Letter               Identifier      15              1         
+Array                Identifier      29              1         
+Negative             Identifier      9               1         
+X                    Identifier      30              2         
+Pi                   Identifier      10              1         
+Y                    Identifier      30              2         
+Z                    Identifier      30              2         
+Total_sum            Identifier      8               4         
+
+
+================================================================================
+TEST 3: STRING/CHARACTER LITERALS WITH ESCAPE SEQUENCES
+Purpose: Verify escape sequence handling in strings and characters
+File: tests/test3.lang
+================================================================================
+
+<KEYWORD, "start", Line: 5, Col: 1>
+<KEYWORD, "declare", Line: 7, Col: 5>
+<IDENTIFIER, "Count", Line: 7, Col: 13>
+<OPERATOR, "=", Line: 7, Col: 19>
+<INTEGER_LITERAL, "10", Line: 7, Col: 21>
+<PUNCTUATOR, ";", Line: 7, Col: 23>
+<KEYWORD, "declare", Line: 8, Col: 5>
+<IDENTIFIER, "Total_sum", Line: 8, Col: 13>
+<OPERATOR, "=", Line: 8, Col: 23>
+<INTEGER_LITERAL, "+42", Line: 8, Col: 25>
+<PUNCTUATOR, ";", Line: 8, Col: 28>
+<KEYWORD, "declare", Line: 9, Col: 5>
+<IDENTIFIER, "Negative", Line: 9, Col: 13>
+<OPERATOR, "=", Line: 9, Col: 22>
+<INTEGER_LITERAL, "-567", Line: 9, Col: 24>
+<PUNCTUATOR, ";", Line: 9, Col: 28>
+<KEYWORD, "declare", Line: 10, Col: 5>
+<IDENTIFIER, "Pi", Line: 10, Col: 13>
+<OPERATOR, "=", Line: 10, Col: 16>
+<FLOAT_LITERAL, "3.14159", Line: 10, Col: 18>
+<PUNCTUATOR, ";", Line: 10, Col: 25>
+<KEYWORD, "declare", Line: 11, Col: 5>
+<IDENTIFIER, "Scientific", Line: 11, Col: 13>
+<OPERATOR, "=", Line: 11, Col: 24>
+<FLOAT_LITERAL, "1.5e10", Line: 11, Col: 26>
+<PUNCTUATOR, ";", Line: 11, Col: 32>
+<KEYWORD, "declare", Line: 12, Col: 5>
+<IDENTIFIER, "Flag", Line: 12, Col: 13>
+<OPERATOR, "=", Line: 12, Col: 18>
+<BOOLEAN_LITERAL, "true", Line: 12, Col: 20>
+<PUNCTUATOR, ";", Line: 12, Col: 24>
+<KEYWORD, "declare", Line: 13, Col: 5>
+<IDENTIFIER, "Status", Line: 13, Col: 13>
+<OPERATOR, "=", Line: 13, Col: 20>
+<BOOLEAN_LITERAL, "false", Line: 13, Col: 22>
+<PUNCTUATOR, ";", Line: 13, Col: 27>
+<KEYWORD, "declare", Line: 14, Col: 5>
+<IDENTIFIER, "Message", Line: 14, Col: 13>
+<OPERATOR, "=", Line: 14, Col: 21>
+<STRING_LITERAL, ""Hello World\nNew Line\tTab \"Quote\""", Line: 14, Col: 23>
+<PUNCTUATOR, ";", Line: 14, Col: 61>
+<KEYWORD, "declare", Line: 15, Col: 5>
+<IDENTIFIER, "Letter", Line: 15, Col: 13>
+<OPERATOR, "=", Line: 15, Col: 20>
+<CHAR_LITERAL, "'A'", Line: 15, Col: 22>
+<PUNCTUATOR, ";", Line: 15, Col: 25>
+<KEYWORD, "declare", Line: 16, Col: 5>
+<IDENTIFIER, "Escaped", Line: 16, Col: 13>
+<OPERATOR, "=", Line: 16, Col: 21>
+<CHAR_LITERAL, "'\''", Line: 16, Col: 23>
+<PUNCTUATOR, ";", Line: 16, Col: 27>
+<KEYWORD, "if", Line: 19, Col: 5>
+<PUNCTUATOR, "(", Line: 19, Col: 8>
+<IDENTIFIER, "Count", Line: 19, Col: 9>
+<OPERATOR, ">=", Line: 19, Col: 15>
+<INTEGER_LITERAL, "10", Line: 19, Col: 18>
+<OPERATOR, "&&", Line: 19, Col: 21>
+<IDENTIFIER, "Flag", Line: 19, Col: 24>
+<OPERATOR, "==", Line: 19, Col: 29>
+<BOOLEAN_LITERAL, "true", Line: 19, Col: 32>
+<OPERATOR, "||", Line: 19, Col: 37>
+<OPERATOR, "!", Line: 19, Col: 40>
+<IDENTIFIER, "Status", Line: 19, Col: 41>
+<PUNCTUATOR, ")", Line: 19, Col: 47>
+<PUNCTUATOR, "{", Line: 19, Col: 49>
+<IDENTIFIER, "Total_sum", Line: 20, Col: 9>
+<OPERATOR, "+=", Line: 20, Col: 19>
+<IDENTIFIER, "Count", Line: 20, Col: 22>
+<PUNCTUATOR, ";", Line: 20, Col: 27>
+<IDENTIFIER, "Count", Line: 21, Col: 9>
+<OPERATOR, "++", Line: 21, Col: 14>
+<PUNCTUATOR, ";", Line: 21, Col: 16>
+<KEYWORD, "output", Line: 22, Col: 9>
+<STRING_LITERAL, ""Count is high"", Line: 22, Col: 16>
+<PUNCTUATOR, ";", Line: 22, Col: 31>
+<PUNCTUATOR, "}", Line: 23, Col: 5>
+<KEYWORD, "else", Line: 23, Col: 7>
+<PUNCTUATOR, "{", Line: 23, Col: 12>
+<IDENTIFIER, "Count", Line: 24, Col: 9>
+<OPERATOR, "--", Line: 24, Col: 14>
+<PUNCTUATOR, ";", Line: 24, Col: 16>
+<IDENTIFIER, "Total_sum", Line: 25, Col: 9>
+<OPERATOR, "-=", Line: 25, Col: 19>
+<INTEGER_LITERAL, "5", Line: 25, Col: 22>
+<PUNCTUATOR, ";", Line: 25, Col: 23>
+<PUNCTUATOR, "}", Line: 26, Col: 5>
+<KEYWORD, "declare", Line: 29, Col: 5>
+<IDENTIFIER, "Array", Line: 29, Col: 13>
+<PUNCTUATOR, "[", Line: 29, Col: 18>
+<INTEGER_LITERAL, "10", Line: 29, Col: 19>
+<PUNCTUATOR, "]", Line: 29, Col: 21>
+<PUNCTUATOR, ";", Line: 29, Col: 22>
+<KEYWORD, "function", Line: 30, Col: 5>
+<IDENTIFIER, "Calculate", Line: 30, Col: 14>
+<PUNCTUATOR, "(", Line: 30, Col: 23>
+<IDENTIFIER, "X", Line: 30, Col: 24>
+<PUNCTUATOR, ",", Line: 30, Col: 25>
+<IDENTIFIER, "Y", Line: 30, Col: 27>
+<PUNCTUATOR, ",", Line: 30, Col: 28>
+<IDENTIFIER, "Z", Line: 30, Col: 30>
+<PUNCTUATOR, ")", Line: 30, Col: 31>
+<PUNCTUATOR, ":", Line: 30, Col: 32>
+<PUNCTUATOR, "{", Line: 30, Col: 34>
+<KEYWORD, "return", Line: 31, Col: 9>
+<IDENTIFIER, "X", Line: 31, Col: 16>
+<OPERATOR, "**", Line: 31, Col: 18>
+<INTEGER_LITERAL, "2", Line: 31, Col: 21>
+<OPERATOR, "+", Line: 31, Col: 23>
+<IDENTIFIER, "Y", Line: 31, Col: 25>
+<OPERATOR, "*", Line: 31, Col: 27>
+<IDENTIFIER, "Z", Line: 31, Col: 29>
+<OPERATOR, "/", Line: 31, Col: 31>
+<INTEGER_LITERAL, "2", Line: 31, Col: 33>
+<OPERATOR, "%", Line: 31, Col: 35>
+<INTEGER_LITERAL, "3", Line: 31, Col: 37>
+<PUNCTUATOR, ";", Line: 31, Col: 38>
+<PUNCTUATOR, "}", Line: 32, Col: 5>
+<KEYWORD, "loop", Line: 34, Col: 5>
+<PUNCTUATOR, "(", Line: 34, Col: 10>
+<IDENTIFIER, "Count", Line: 34, Col: 11>
+<OPERATOR, "<", Line: 34, Col: 17>
+<INTEGER_LITERAL, "100", Line: 34, Col: 19>
+<PUNCTUATOR, ")", Line: 34, Col: 22>
+<PUNCTUATOR, "{", Line: 34, Col: 24>
+<KEYWORD, "condition", Line: 35, Col: 9>
+<PUNCTUATOR, "(", Line: 35, Col: 19>
+<IDENTIFIER, "Count", Line: 35, Col: 20>
+<OPERATOR, "!=", Line: 35, Col: 26>
+<INTEGER_LITERAL, "50", Line: 35, Col: 29>
+<PUNCTUATOR, ")", Line: 35, Col: 31>
+<PUNCTUATOR, "{", Line: 35, Col: 33>
+<KEYWORD, "break", Line: 36, Col: 13>
+<PUNCTUATOR, ";", Line: 36, Col: 18>
+<PUNCTUATOR, "}", Line: 37, Col: 9>
+<KEYWORD, "continue", Line: 38, Col: 9>
+<PUNCTUATOR, ";", Line: 38, Col: 17>
+<PUNCTUATOR, "}", Line: 39, Col: 5>
+<KEYWORD, "input", Line: 41, Col: 5>
+<IDENTIFIER, "Count", Line: 41, Col: 11>
+<PUNCTUATOR, ";", Line: 41, Col: 16>
+<KEYWORD, "output", Line: 42, Col: 5>
+<IDENTIFIER, "Total_sum", Line: 42, Col: 12>
+<PUNCTUATOR, ";", Line: 42, Col: 21>
+<KEYWORD, "finish", Line: 43, Col: 1>
+<EOF, "EOF", Line: 44, Col: 1>
+
+--- Scanner Statistics ---
+Total Tokens: 144
+Lines Processed: 44
+Comments Removed: 5
+
+--- Token Counts ---
+KEYWORD: 24
+IDENTIFIER: 30
+INTEGER_LITERAL: 11
+FLOAT_LITERAL: 2
+STRING_LITERAL: 2
+CHAR_LITERAL: 2
+BOOLEAN_LITERAL: 3
+OPERATOR: 26
+PUNCTUATOR: 44
+EOF: 0
+
+--- Symbol Table ---
+Name                 Type            First Line      Freq      
+-------------------------------------------------------------
+Status               Identifier      13              2         
+Message              Identifier      14              1         
+Scientific           Identifier      11              1         
+Calculate            Identifier      30              1         
+Count                Identifier      7               8         
+Flag                 Identifier      12              2         
+Escaped              Identifier      16              1         
+Letter               Identifier      15              1         
+Array                Identifier      29              1         
+Negative             Identifier      9               1         
+X                    Identifier      30              2         
+Pi                   Identifier      10              1         
+Y                    Identifier      30              2         
+Z                    Identifier      30              2         
+Total_sum            Identifier      8               4         
+
+
+================================================================================
+TEST 4: LEXICAL ERRORS
+Purpose: Test error handling for invalid tokens
+File: tests/test4.lang
+================================================================================
+
+<KEYWORD, "start", Line: 5, Col: 1>
+<KEYWORD, "declare", Line: 7, Col: 5>
+<IDENTIFIER, "Count", Line: 7, Col: 13>
+<OPERATOR, "=", Line: 7, Col: 19>
+<INTEGER_LITERAL, "10", Line: 7, Col: 21>
+<PUNCTUATOR, ";", Line: 7, Col: 23>
+<KEYWORD, "declare", Line: 8, Col: 5>
+<IDENTIFIER, "Total_sum", Line: 8, Col: 13>
+<OPERATOR, "=", Line: 8, Col: 23>
+<INTEGER_LITERAL, "+42", Line: 8, Col: 25>
+<PUNCTUATOR, ";", Line: 8, Col: 28>
+<KEYWORD, "declare", Line: 9, Col: 5>
+<IDENTIFIER, "Negative", Line: 9, Col: 13>
+<OPERATOR, "=", Line: 9, Col: 22>
+<INTEGER_LITERAL, "-567", Line: 9, Col: 24>
+<PUNCTUATOR, ";", Line: 9, Col: 28>
+<KEYWORD, "declare", Line: 10, Col: 5>
+<IDENTIFIER, "Pi", Line: 10, Col: 13>
+<OPERATOR, "=", Line: 10, Col: 16>
+<FLOAT_LITERAL, "3.14159", Line: 10, Col: 18>
+<PUNCTUATOR, ";", Line: 10, Col: 25>
+<KEYWORD, "declare", Line: 11, Col: 5>
+<IDENTIFIER, "Scientific", Line: 11, Col: 13>
+<OPERATOR, "=", Line: 11, Col: 24>
+<FLOAT_LITERAL, "1.5e10", Line: 11, Col: 26>
+<PUNCTUATOR, ";", Line: 11, Col: 32>
+<KEYWORD, "declare", Line: 12, Col: 5>
+<IDENTIFIER, "Flag", Line: 12, Col: 13>
+<OPERATOR, "=", Line: 12, Col: 18>
+<BOOLEAN_LITERAL, "true", Line: 12, Col: 20>
+<PUNCTUATOR, ";", Line: 12, Col: 24>
+<KEYWORD, "declare", Line: 13, Col: 5>
+<IDENTIFIER, "Status", Line: 13, Col: 13>
+<OPERATOR, "=", Line: 13, Col: 20>
+<BOOLEAN_LITERAL, "false", Line: 13, Col: 22>
+<PUNCTUATOR, ";", Line: 13, Col: 27>
+<KEYWORD, "declare", Line: 14, Col: 5>
+<IDENTIFIER, "Message", Line: 14, Col: 13>
+<OPERATOR, "=", Line: 14, Col: 21>
+<STRING_LITERAL, ""Hello World\nNew Line\tTab \"Quote\""", Line: 14, Col: 23>
+<PUNCTUATOR, ";", Line: 14, Col: 61>
+<KEYWORD, "declare", Line: 15, Col: 5>
+<IDENTIFIER, "Letter", Line: 15, Col: 13>
+<OPERATOR, "=", Line: 15, Col: 20>
+<CHAR_LITERAL, "'A'", Line: 15, Col: 22>
+<PUNCTUATOR, ";", Line: 15, Col: 25>
+<KEYWORD, "declare", Line: 16, Col: 5>
+<IDENTIFIER, "Escaped", Line: 16, Col: 13>
+<OPERATOR, "=", Line: 16, Col: 21>
+<CHAR_LITERAL, "'\''", Line: 16, Col: 23>
+<PUNCTUATOR, ";", Line: 16, Col: 27>
+<KEYWORD, "if", Line: 19, Col: 5>
+<PUNCTUATOR, "(", Line: 19, Col: 8>
+<IDENTIFIER, "Count", Line: 19, Col: 9>
+<OPERATOR, ">=", Line: 19, Col: 15>
+<INTEGER_LITERAL, "10", Line: 19, Col: 18>
+<OPERATOR, "&&", Line: 19, Col: 21>
+<IDENTIFIER, "Flag", Line: 19, Col: 24>
+<OPERATOR, "==", Line: 19, Col: 29>
+<BOOLEAN_LITERAL, "true", Line: 19, Col: 32>
+<OPERATOR, "||", Line: 19, Col: 37>
+<OPERATOR, "!", Line: 19, Col: 40>
+<IDENTIFIER, "Status", Line: 19, Col: 41>
+<PUNCTUATOR, ")", Line: 19, Col: 47>
+<PUNCTUATOR, "{", Line: 19, Col: 49>
+<IDENTIFIER, "Total_sum", Line: 20, Col: 9>
+<OPERATOR, "+=", Line: 20, Col: 19>
+<IDENTIFIER, "Count", Line: 20, Col: 22>
+<PUNCTUATOR, ";", Line: 20, Col: 27>
+<IDENTIFIER, "Count", Line: 21, Col: 9>
+<OPERATOR, "++", Line: 21, Col: 14>
+<PUNCTUATOR, ";", Line: 21, Col: 16>
+<KEYWORD, "output", Line: 22, Col: 9>
+<STRING_LITERAL, ""Count is high"", Line: 22, Col: 16>
+<PUNCTUATOR, ";", Line: 22, Col: 31>
+<PUNCTUATOR, "}", Line: 23, Col: 5>
+<KEYWORD, "else", Line: 23, Col: 7>
+<PUNCTUATOR, "{", Line: 23, Col: 12>
+<IDENTIFIER, "Count", Line: 24, Col: 9>
+<OPERATOR, "--", Line: 24, Col: 14>
+<PUNCTUATOR, ";", Line: 24, Col: 16>
+<IDENTIFIER, "Total_sum", Line: 25, Col: 9>
+<OPERATOR, "-=", Line: 25, Col: 19>
+<INTEGER_LITERAL, "5", Line: 25, Col: 22>
+<PUNCTUATOR, ";", Line: 25, Col: 23>
+<PUNCTUATOR, "}", Line: 26, Col: 5>
+<KEYWORD, "declare", Line: 29, Col: 5>
+<IDENTIFIER, "Array", Line: 29, Col: 13>
+<PUNCTUATOR, "[", Line: 29, Col: 18>
+<INTEGER_LITERAL, "10", Line: 29, Col: 19>
+<PUNCTUATOR, "]", Line: 29, Col: 21>
+<PUNCTUATOR, ";", Line: 29, Col: 22>
+<KEYWORD, "function", Line: 30, Col: 5>
+<IDENTIFIER, "Calculate", Line: 30, Col: 14>
+<PUNCTUATOR, "(", Line: 30, Col: 23>
+<IDENTIFIER, "X", Line: 30, Col: 24>
+<PUNCTUATOR, ",", Line: 30, Col: 25>
+<IDENTIFIER, "Y", Line: 30, Col: 27>
+<PUNCTUATOR, ",", Line: 30, Col: 28>
+<IDENTIFIER, "Z", Line: 30, Col: 30>
+<PUNCTUATOR, ")", Line: 30, Col: 31>
+<PUNCTUATOR, ":", Line: 30, Col: 32>
+<PUNCTUATOR, "{", Line: 30, Col: 34>
+<KEYWORD, "return", Line: 31, Col: 9>
+<IDENTIFIER, "X", Line: 31, Col: 16>
+<OPERATOR, "**", Line: 31, Col: 18>
+<INTEGER_LITERAL, "2", Line: 31, Col: 21>
+<OPERATOR, "+", Line: 31, Col: 23>
+<IDENTIFIER, "Y", Line: 31, Col: 25>
+<OPERATOR, "*", Line: 31, Col: 27>
+<IDENTIFIER, "Z", Line: 31, Col: 29>
+<OPERATOR, "/", Line: 31, Col: 31>
+<INTEGER_LITERAL, "2", Line: 31, Col: 33>
+<OPERATOR, "%", Line: 31, Col: 35>
+<INTEGER_LITERAL, "3", Line: 31, Col: 37>
+<PUNCTUATOR, ";", Line: 31, Col: 38>
+<PUNCTUATOR, "}", Line: 32, Col: 5>
+<KEYWORD, "loop", Line: 34, Col: 5>
+<PUNCTUATOR, "(", Line: 34, Col: 10>
+<IDENTIFIER, "Count", Line: 34, Col: 11>
+<OPERATOR, "<", Line: 34, Col: 17>
+<INTEGER_LITERAL, "100", Line: 34, Col: 19>
+<PUNCTUATOR, ")", Line: 34, Col: 22>
+<PUNCTUATOR, "{", Line: 34, Col: 24>
+<KEYWORD, "condition", Line: 35, Col: 9>
+<PUNCTUATOR, "(", Line: 35, Col: 19>
+<IDENTIFIER, "Count", Line: 35, Col: 20>
+<OPERATOR, "!=", Line: 35, Col: 26>
+<INTEGER_LITERAL, "50", Line: 35, Col: 29>
+<PUNCTUATOR, ")", Line: 35, Col: 31>
+<PUNCTUATOR, "{", Line: 35, Col: 33>
+<KEYWORD, "break", Line: 36, Col: 13>
+<PUNCTUATOR, ";", Line: 36, Col: 18>
+<PUNCTUATOR, "}", Line: 37, Col: 9>
+<KEYWORD, "continue", Line: 38, Col: 9>
+<PUNCTUATOR, ";", Line: 38, Col: 17>
+<PUNCTUATOR, "}", Line: 39, Col: 5>
+<KEYWORD, "input", Line: 41, Col: 5>
+<IDENTIFIER, "Count", Line: 41, Col: 11>
+<PUNCTUATOR, ";", Line: 41, Col: 16>
+<KEYWORD, "output", Line: 42, Col: 5>
+<IDENTIFIER, "Total_sum", Line: 42, Col: 12>
+<PUNCTUATOR, ";", Line: 42, Col: 21>
+<KEYWORD, "finish", Line: 43, Col: 1>
+<EOF, "EOF", Line: 44, Col: 1>
+
+--- Scanner Statistics ---
+Total Tokens: 144
+Lines Processed: 44
+Comments Removed: 5
+
+--- Token Counts ---
+KEYWORD: 24
+IDENTIFIER: 30
+INTEGER_LITERAL: 11
+FLOAT_LITERAL: 2
+STRING_LITERAL: 2
+CHAR_LITERAL: 2
+BOOLEAN_LITERAL: 3
+OPERATOR: 26
+PUNCTUATOR: 44
+EOF: 0
+
+--- Symbol Table ---
+Name                 Type            First Line      Freq      
+-------------------------------------------------------------
+Status               Identifier      13              2         
+Message              Identifier      14              1         
+Scientific           Identifier      11              1         
+Calculate            Identifier      30              1         
+Count                Identifier      7               8         
+Flag                 Identifier      12              2         
+Escaped              Identifier      16              1         
+Letter               Identifier      15              1         
+Array                Identifier      29              1         
+Negative             Identifier      9               1         
+X                    Identifier      30              2         
+Pi                   Identifier      10              1         
+Y                    Identifier      30              2         
+Z                    Identifier      30              2         
+Total_sum            Identifier      8               4         
+
+
+================================================================================
+TEST 5: COMMENTS
+Purpose: Verify comment handling and line number tracking
+File: tests/test5.lang
+================================================================================
+
+<KEYWORD, "start", Line: 5, Col: 1>
+<KEYWORD, "declare", Line: 7, Col: 5>
+<IDENTIFIER, "Count", Line: 7, Col: 13>
+<OPERATOR, "=", Line: 7, Col: 19>
+<INTEGER_LITERAL, "10", Line: 7, Col: 21>
+<PUNCTUATOR, ";", Line: 7, Col: 23>
+<KEYWORD, "declare", Line: 8, Col: 5>
+<IDENTIFIER, "Total_sum", Line: 8, Col: 13>
+<OPERATOR, "=", Line: 8, Col: 23>
+<INTEGER_LITERAL, "+42", Line: 8, Col: 25>
+<PUNCTUATOR, ";", Line: 8, Col: 28>
+<KEYWORD, "declare", Line: 9, Col: 5>
+<IDENTIFIER, "Negative", Line: 9, Col: 13>
+<OPERATOR, "=", Line: 9, Col: 22>
+<INTEGER_LITERAL, "-567", Line: 9, Col: 24>
+<PUNCTUATOR, ";", Line: 9, Col: 28>
+<KEYWORD, "declare", Line: 10, Col: 5>
+<IDENTIFIER, "Pi", Line: 10, Col: 13>
+<OPERATOR, "=", Line: 10, Col: 16>
+<FLOAT_LITERAL, "3.14159", Line: 10, Col: 18>
+<PUNCTUATOR, ";", Line: 10, Col: 25>
+<KEYWORD, "declare", Line: 11, Col: 5>
+<IDENTIFIER, "Scientific", Line: 11, Col: 13>
+<OPERATOR, "=", Line: 11, Col: 24>
+<FLOAT_LITERAL, "1.5e10", Line: 11, Col: 26>
+<PUNCTUATOR, ";", Line: 11, Col: 32>
+<KEYWORD, "declare", Line: 12, Col: 5>
+<IDENTIFIER, "Flag", Line: 12, Col: 13>
+<OPERATOR, "=", Line: 12, Col: 18>
+<BOOLEAN_LITERAL, "true", Line: 12, Col: 20>
+<PUNCTUATOR, ";", Line: 12, Col: 24>
+<KEYWORD, "declare", Line: 13, Col: 5>
+<IDENTIFIER, "Status", Line: 13, Col: 13>
+<OPERATOR, "=", Line: 13, Col: 20>
+<BOOLEAN_LITERAL, "false", Line: 13, Col: 22>
+<PUNCTUATOR, ";", Line: 13, Col: 27>
+<KEYWORD, "declare", Line: 14, Col: 5>
+<IDENTIFIER, "Message", Line: 14, Col: 13>
+<OPERATOR, "=", Line: 14, Col: 21>
+<STRING_LITERAL, ""Hello World\nNew Line\tTab \"Quote\""", Line: 14, Col: 23>
+<PUNCTUATOR, ";", Line: 14, Col: 61>
+<KEYWORD, "declare", Line: 15, Col: 5>
+<IDENTIFIER, "Letter", Line: 15, Col: 13>
+<OPERATOR, "=", Line: 15, Col: 20>
+<CHAR_LITERAL, "'A'", Line: 15, Col: 22>
+<PUNCTUATOR, ";", Line: 15, Col: 25>
+<KEYWORD, "declare", Line: 16, Col: 5>
+<IDENTIFIER, "Escaped", Line: 16, Col: 13>
+<OPERATOR, "=", Line: 16, Col: 21>
+<CHAR_LITERAL, "'\''", Line: 16, Col: 23>
+<PUNCTUATOR, ";", Line: 16, Col: 27>
+<KEYWORD, "if", Line: 19, Col: 5>
+<PUNCTUATOR, "(", Line: 19, Col: 8>
+<IDENTIFIER, "Count", Line: 19, Col: 9>
+<OPERATOR, ">=", Line: 19, Col: 15>
+<INTEGER_LITERAL, "10", Line: 19, Col: 18>
+<OPERATOR, "&&", Line: 19, Col: 21>
+<IDENTIFIER, "Flag", Line: 19, Col: 24>
+<OPERATOR, "==", Line: 19, Col: 29>
+<BOOLEAN_LITERAL, "true", Line: 19, Col: 32>
+<OPERATOR, "||", Line: 19, Col: 37>
+<OPERATOR, "!", Line: 19, Col: 40>
+<IDENTIFIER, "Status", Line: 19, Col: 41>
+<PUNCTUATOR, ")", Line: 19, Col: 47>
+<PUNCTUATOR, "{", Line: 19, Col: 49>
+<IDENTIFIER, "Total_sum", Line: 20, Col: 9>
+<OPERATOR, "+=", Line: 20, Col: 19>
+<IDENTIFIER, "Count", Line: 20, Col: 22>
+<PUNCTUATOR, ";", Line: 20, Col: 27>
+<IDENTIFIER, "Count", Line: 21, Col: 9>
+<OPERATOR, "++", Line: 21, Col: 14>
+<PUNCTUATOR, ";", Line: 21, Col: 16>
+<KEYWORD, "output", Line: 22, Col: 9>
+<STRING_LITERAL, ""Count is high"", Line: 22, Col: 16>
+<PUNCTUATOR, ";", Line: 22, Col: 31>
+<PUNCTUATOR, "}", Line: 23, Col: 5>
+<KEYWORD, "else", Line: 23, Col: 7>
+<PUNCTUATOR, "{", Line: 23, Col: 12>
+<IDENTIFIER, "Count", Line: 24, Col: 9>
+<OPERATOR, "--", Line: 24, Col: 14>
+<PUNCTUATOR, ";", Line: 24, Col: 16>
+<IDENTIFIER, "Total_sum", Line: 25, Col: 9>
+<OPERATOR, "-=", Line: 25, Col: 19>
+<INTEGER_LITERAL, "5", Line: 25, Col: 22>
+<PUNCTUATOR, ";", Line: 25, Col: 23>
+<PUNCTUATOR, "}", Line: 26, Col: 5>
+<KEYWORD, "declare", Line: 29, Col: 5>
+<IDENTIFIER, "Array", Line: 29, Col: 13>
+<PUNCTUATOR, "[", Line: 29, Col: 18>
+<INTEGER_LITERAL, "10", Line: 29, Col: 19>
+<PUNCTUATOR, "]", Line: 29, Col: 21>
+<PUNCTUATOR, ";", Line: 29, Col: 22>
+<KEYWORD, "function", Line: 30, Col: 5>
+<IDENTIFIER, "Calculate", Line: 30, Col: 14>
+<PUNCTUATOR, "(", Line: 30, Col: 23>
+<IDENTIFIER, "X", Line: 30, Col: 24>
+<PUNCTUATOR, ",", Line: 30, Col: 25>
+<IDENTIFIER, "Y", Line: 30, Col: 27>
+<PUNCTUATOR, ",", Line: 30, Col: 28>
+<IDENTIFIER, "Z", Line: 30, Col: 30>
+<PUNCTUATOR, ")", Line: 30, Col: 31>
+<PUNCTUATOR, ":", Line: 30, Col: 32>
+<PUNCTUATOR, "{", Line: 30, Col: 34>
+<KEYWORD, "return", Line: 31, Col: 9>
+<IDENTIFIER, "X", Line: 31, Col: 16>
+<OPERATOR, "**", Line: 31, Col: 18>
+<INTEGER_LITERAL, "2", Line: 31, Col: 21>
+<OPERATOR, "+", Line: 31, Col: 23>
+<IDENTIFIER, "Y", Line: 31, Col: 25>
+<OPERATOR, "*", Line: 31, Col: 27>
+<IDENTIFIER, "Z", Line: 31, Col: 29>
+<OPERATOR, "/", Line: 31, Col: 31>
+<INTEGER_LITERAL, "2", Line: 31, Col: 33>
+<OPERATOR, "%", Line: 31, Col: 35>
+<INTEGER_LITERAL, "3", Line: 31, Col: 37>
+<PUNCTUATOR, ";", Line: 31, Col: 38>
+<PUNCTUATOR, "}", Line: 32, Col: 5>
+<KEYWORD, "loop", Line: 34, Col: 5>
+<PUNCTUATOR, "(", Line: 34, Col: 10>
+<IDENTIFIER, "Count", Line: 34, Col: 11>
+<OPERATOR, "<", Line: 34, Col: 17>
+<INTEGER_LITERAL, "100", Line: 34, Col: 19>
+<PUNCTUATOR, ")", Line: 34, Col: 22>
+<PUNCTUATOR, "{", Line: 34, Col: 24>
+<KEYWORD, "condition", Line: 35, Col: 9>
+<PUNCTUATOR, "(", Line: 35, Col: 19>
+<IDENTIFIER, "Count", Line: 35, Col: 20>
+<OPERATOR, "!=", Line: 35, Col: 26>
+<INTEGER_LITERAL, "50", Line: 35, Col: 29>
+<PUNCTUATOR, ")", Line: 35, Col: 31>
+<PUNCTUATOR, "{", Line: 35, Col: 33>
+<KEYWORD, "break", Line: 36, Col: 13>
+<PUNCTUATOR, ";", Line: 36, Col: 18>
+<PUNCTUATOR, "}", Line: 37, Col: 9>
+<KEYWORD, "continue", Line: 38, Col: 9>
+<PUNCTUATOR, ";", Line: 38, Col: 17>
+<PUNCTUATOR, "}", Line: 39, Col: 5>
+<KEYWORD, "input", Line: 41, Col: 5>
+<IDENTIFIER, "Count", Line: 41, Col: 11>
+<PUNCTUATOR, ";", Line: 41, Col: 16>
+<KEYWORD, "output", Line: 42, Col: 5>
+<IDENTIFIER, "Total_sum", Line: 42, Col: 12>
+<PUNCTUATOR, ";", Line: 42, Col: 21>
+<KEYWORD, "finish", Line: 43, Col: 1>
+<EOF, "EOF", Line: 44, Col: 1>
+
+--- Scanner Statistics ---
+Total Tokens: 144
+Lines Processed: 44
+Comments Removed: 5
+
+--- Token Counts ---
+KEYWORD: 24
+IDENTIFIER: 30
+INTEGER_LITERAL: 11
+FLOAT_LITERAL: 2
+STRING_LITERAL: 2
+CHAR_LITERAL: 2
+BOOLEAN_LITERAL: 3
+OPERATOR: 26
+PUNCTUATOR: 44
+EOF: 0
+
+--- Symbol Table ---
+Name                 Type            First Line      Freq      
+-------------------------------------------------------------
+Status               Identifier      13              2         
+Message              Identifier      14              1         
+Scientific           Identifier      11              1         
+Calculate            Identifier      30              1         
+Count                Identifier      7               8         
+Flag                 Identifier      12              2         
+Escaped              Identifier      16              1         
+Letter               Identifier      15              1         
+Array                Identifier      29              1         
+Negative             Identifier      9               1         
+X                    Identifier      30              2         
+Pi                   Identifier      10              1         
+Y                    Identifier      30              2         
+Z                    Identifier      30              2         
+Total_sum            Identifier      8               4         
+
+
+================================================================================
+END OF TEST RESULTS
+================================================================================
